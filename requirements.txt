@@ -1,0 +1,10 @@
+numpy>=2.0
+scipy
+pandas
+matplotlib
+scikit-learn>=1.6
+torch>=2.6
+joblib
+pennylane
+qiskit>=2.1
+qiskit-machine-learning
