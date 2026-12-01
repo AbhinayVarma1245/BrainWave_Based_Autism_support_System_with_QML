@@ -18,7 +18,7 @@ Detecting **P300 event-related potentials** in EEG signals with classical and qu
 
 The data is **not** included in this repository. Download it from Kaggle:
 
-**[DATASET NAME – replace with the exact title](PASTE-KAGGLE-LINK-HERE)**
+**https://www.kaggle.com/datasets/disbeat/bciaut-p300**
 
 Place the `.mat` files in a `data/` folder in the project root. Each file is expected to contain a `data` struct with `X` (time × channels EEG) and `flash` (event onsets and labels). Please follow the dataset's license and cite its authors.
 
